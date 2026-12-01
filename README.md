@@ -1,70 +1,48 @@
-# Hi, I'm Elvis
+<div align="center">
 
-### Full-Stack Developer
+# Elvis Murati
 
-Full Stack Developer with a Bachelor's degree in Computer Engineering, currently pursuing a Master's in Cyber Security. I build responsive web applications and RESTful APIs using React, Next.js, Node.js (Express, NestJS), MongoDB and MySQL. I have experience integrating frontend applications with backend systems, implementing authentication and authorization, and designing databases. I write clean, maintainable code and learn new technologies quickly.
+**Full-Stack Developer · Cyber Security (MSc candidate)**
 
----
+I build fast, secure web applications, from the interface to the database.
 
-### Technical Skills
+<a href="https://elvismurati.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/elvis-murati-735b40157"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-**Frontend Development**
-- HTML5, CSS3
-- JavaScript (ES6+)
-- TypeScript
-- React.js
-- Next.js
-- Tailwind CSS
-- Material UI
-
-**Backend Development**
-- Node.js
-- Express.js
-- NestJS
-- RESTful APIs
-- API Integration
-- Authentication & Authorization
-
-**Databases**
-- MongoDB
-- MySQL
-- Database Design
-- Data Modeling
-
-**Tools & Technologies**
-- Git
-- GitHub
-- Docker
-- npm / Yarn
+</div>
 
 ---
 
-### Development Approach
+### About
 
-- Building responsive and scalable web applications.
-- Developing RESTful APIs and backend services.
-- Integrating frontend applications with backend systems.
-- Working with relational and NoSQL databases.
-- Writing clean, reusable, and maintainable code.
-- Using Git for version control and collaborative development.
+- 🎓 **BSc** in Computer Engineering, now pursuing an **MSc** in Cyber Security
+- ⚙️ I build full-stack applications with **React / Next.js** on the front and **Node.js (Express, NestJS)** on the back
+- 🔐 I care about solid authentication and access control, clean data models, and keeping systems secure
+- 🌱 Currently going deeper into **NestJS architecture**, **advanced Next.js**, and **application security**
+
+### Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,materialui&theme=dark" alt="Frontend" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql&theme=dark" alt="Backend" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Tools" />
+</p>
+
+### What I Do
+
+| | |
+|---|---|
+| **Frontend** | Responsive interfaces with React, Next.js and Tailwind |
+| **Backend** | REST APIs and services with Express and NestJS |
+| **Data** | Schema design and modeling in MongoDB and MySQL |
+| **Security** | Authentication, authorization, and secure-by-default code |
 
 ---
 
-### Currently Improving
+<div align="center">
 
-- Advanced React.js and Next.js development.
-- Backend architecture with NestJS.
-- Database optimization and API development.
-- Software engineering principles and best practices.
+<i>"You can't do epic with basic people."</i>
 
----
-
-### Connect With Me
-
-- GitHub: https://github.com/v1ct0R7
-- LinkedIn: https://www.linkedin.com/in/elvis-murati-735b40157
-- Portfolio: https://portofolio-elvis.vercel.app
-
----
-
-*You can't do epic with basic people*
+</div>
