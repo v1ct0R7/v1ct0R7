@@ -39,6 +39,8 @@ I build taxi, logistics and booking platforms, from the interface to the databas
 
 **AI tools:** Claude Code, Codex, Cursor
 
+**Engineering Workflow Skills:** I don't just prompt, I work with a system. I use Claude Code through a structured set of engineering skills and written project rules, so AI-assisted work stays efficient, consistent and held to the same standards as the rest of my code.
+
 ### Selected Work
 
 | Project | What it is | Stack |
