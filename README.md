@@ -4,7 +4,9 @@
 
 **Full-Stack Developer · MSc Cyber Security student · Tirana, Albania**
 
-I have been building booking products for paying clients since 2022, from the interface to the database.
+I build taxi, logistics and booking platforms, from the interface to the database.
+
+**Open to full-stack roles**
 
 <a href="https://elvismurati.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/elvis-murati-735b40157"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,9 +17,10 @@ I have been building booking products for paying clients since 2022, from the in
 
 ### About
 
-- 💼 Freelance full-stack developer since 2022, with earlier roles in **frontend**, **Python** and **IT support**
-- 🎓 **MSc in Cyber Security** at the University of Tirana (2026 – present), after a **Bachelor of Information Technology and Innovation** at Luarasi University
-- 📚 Completed the **Advanced Full-Stack Program** at Holberton School (2026)
+- 💼 Freelance since 2022: I build my own web products for taxi, rental, barbershop and logistics businesses, and take on smaller client tasks
+- 🧭 Earlier roles in **frontend**, **Python** and **IT support**
+- 🎓 **MSc in Cyber Security** at the University of Tirana (2026 – present), after a **Bachelor in Information Technology and Innovation** at Luarasi University
+- 📚 **Advanced Full-Stack Program** at Holberton School (Jun – Dec 2026)
 - 🗣️ Albanian (native), English (fluent), Italian (basic)
 
 ### Tech Stack
@@ -32,20 +35,23 @@ I have been building booking products for paying clients since 2022, from the in
 
 **Also:** shadcn/ui, PWA, Drizzle ORM, TiDB Cloud, Zod, Stripe, Twilio, Playwright
 
-**Security:** row-level security, JWT, MFA, CSP, rate limiting, Semgrep, gitleaks, OWASP ZAP
+**Security:** row-level security, JWT, MFA, CSP, rate limiting, Semgrep, Gitleaks, OWASP ZAP
+
+**AI tools:** Claude Code, Codex, Cursor
 
 ### Selected Work
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Tirana Ride](https://tiranaride.vercel.app)** | Taxi booking platform for a UK client (pre-launch): customer, driver and admin apps with a shared API, built in two months | React, Node.js, Express, MySQL/TiDB, Sequelize, Mapbox, Firebase, Docker |
-| **[Guest Check-in Platform](https://vilamurati.vercel.app)** | Five-language guide for Airbnb guests, sold to four hosts. It opens only after host approval, and guest data is deleted after 30 days | JavaScript, Node.js, TiDB/MySQL, PWA, Web Push |
-| **[Vila Murati](https://vila-murati.vercel.app)** | Apartment booking website with an admin panel for bookings, guest orders and payment reviews | – |
-| **Barbershop Booking Platform** | Online reservations in three languages (launching soon), with Stripe payments, two-factor login and row-level security on every table | Next.js, TypeScript, PostgreSQL (Supabase), Drizzle, Tailwind CSS, Redis, Stripe |
+| **[Tirana Ride](https://tiranaride.vercel.app)** | Taxi booking platform built in two months (pre-launch): customer, driver and admin apps on one API, with upfront prices, SMS codes and push notifications | React, Node.js, Express, MySQL/TiDB, Sequelize, Mapbox, Firebase, Docker |
+| **Barbershop Booking Platform** | Online reservations in three languages (launching soon), with Stripe payments, SMS and email notifications, two-factor login and row-level security on every table | Next.js, TypeScript, PostgreSQL (Supabase), Drizzle, Tailwind CSS, Redis, Stripe |
+| **[Guest Check-in Platform](https://vilamurati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-checkin-template) | Five-language web app sold to four rental hosts and used by 45 guests so far. Shares the door code only after host approval and deletes guest data after 30 days | JavaScript, Node.js, MySQL/TiDB, PWA, Web Push |
+| **[Guest House Booking](https://vila-murati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-House-Template) | Five-language site for booking stays and ordering drinks, with an admin panel to manage both. Live for my own rental apartment | React, TypeScript, Node.js, Express, MySQL, Sequelize, Docker |
+| **Freight Forward** · [code](https://github.com/v1ct0R7/freight-forward-merimonga) | Logistics and dispatch system, in development by a team of three: customer orders, container planning, driver dispatch and delivery status | React, Node.js, MySQL |
 
 ### Research
 
-**[Encryption at Rest Benchmark](https://github.com/v1ct0R7/Encrypt-stored-data)** (MSc, co-authored): compared disk, database and column encryption in PostgreSQL and MariaDB over 120 test runs. Column encryption cut throughput by up to 71%; the others stayed within about 7% when data fit in memory.
+**[Encryption at Rest Benchmark](https://github.com/v1ct0R7/Encrypt-stored-data)** (MSc, co-authored): compared disk, database and column encryption at rest in 120 test runs. Only column encryption hid sensitive data from a database administrator, but it cut throughput by up to 71%.
 
 ### Experience
 
