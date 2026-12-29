@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · MSc Cyber Security student · Tirana, Albania**
 
-I build taxi, logistics and booking platforms, from the interface to the database.
+I build and deploy production web applications for local businesses, from the interface to a secure backend.
 
 **Open to full-stack roles**
 
@@ -17,11 +17,11 @@ I build taxi, logistics and booking platforms, from the interface to the databas
 
 ### About
 
-- 💼 Freelance since 2022: I build my own web products for taxi, rental, barbershop and logistics businesses, and take on smaller client tasks
+- 💼 Freelance since 2022: I build my own web products for barbershop, taxi, rental, logistics and retail businesses, and take on smaller client tasks
 - 🧭 Earlier roles in **frontend**, **Python** and **IT support**
 - 🎓 **MSc in Cyber Security** at the University of Tirana (2026 – present), after a **Bachelor in Information Technology and Innovation** at Luarasi University
 - 📚 **Advanced Full-Stack Program** at Holberton School (Jun – Dec 2026)
-- 🗣️ Albanian (native), English (fluent), Italian (basic)
+- 🗣️ Albanian (native), English (fluent), Italian (intermediate)
 
 ### Tech Stack
 
@@ -33,23 +33,27 @@ I build taxi, logistics and booking platforms, from the interface to the databas
   <img src="https://skillicons.dev/icons?i=docker,githubactions,git,vercel&theme=dark" alt="Docker, GitHub Actions, Git, Vercel" />
 </p>
 
-**Also:** shadcn/ui, PWA, Drizzle ORM, TiDB Cloud, Zod, Stripe, Twilio, Playwright
+**Also:** REST APIs, Pandas, NumPy, Drizzle ORM, TiDB Cloud, Stripe, Twilio, Firebase, Mapbox, PWA, shadcn/ui, Zod
 
-**Security:** row-level security, JWT, MFA, CSP, rate limiting, Semgrep, Gitleaks, OWASP ZAP
+**Testing:** Playwright, Vitest
+
+**Security:** row-level security, JWT, two-factor login (MFA), CSP, rate limiting, Semgrep, CodeQL, Gitleaks, OWASP ZAP
 
 **AI tools:** Claude Code, Codex, Cursor
 
-**Engineering Workflow Skills:** I don't just prompt, I work with a system. I use Claude Code through a structured set of engineering skills and written project rules, so AI-assisted work stays efficient, consistent and held to the same standards as the rest of my code.
+**Engineering Workflow Skills** (planning, test fixing, code review, Git): I don't just prompt, I work with a system. I use Claude Code through a structured set of engineering skills and written project rules, so AI-assisted work stays efficient, consistent and held to the same standards as the rest of my code.
 
-### Selected Work
+### Live Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Tirana Ride](https://tiranaride.vercel.app)** | Taxi booking platform built in two months (pre-launch): customer, driver and admin apps on one API, with upfront prices, SMS codes and push notifications | React, Node.js, Express, MySQL/TiDB, Sequelize, Mapbox, Firebase, Docker |
-| **Barbershop Booking Platform** | Online reservations in three languages (launching soon), with Stripe payments, SMS and email notifications, two-factor login and row-level security on every table | Next.js, TypeScript, PostgreSQL (Supabase), Drizzle, Tailwind CSS, Redis, Stripe |
-| **[Guest Check-in Platform](https://vilamurati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-checkin-template) | Five-language web app sold to four rental hosts and used by 45 guests so far. Shares the door code only after host approval and deletes guest data after 30 days | JavaScript, Node.js, MySQL/TiDB, PWA, Web Push |
-| **[Guest House Booking](https://vila-murati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-House-Template) | Five-language site for booking stays and ordering drinks, with an admin panel to manage both. Live for my own rental apartment | React, TypeScript, Node.js, Express, MySQL, Sequelize, Docker |
-| **Freight Forward** · [code](https://github.com/v1ct0R7/freight-forward-merimonga) | Logistics and dispatch system, in development by a team of three: customer orders, container planning, driver dispatch and delivery status | React, Node.js, MySQL |
+| **[Barbershop Booking Platform](https://termini-prezantim.vercel.app)** | Barbershops manage appointments in one calendar and clients book with their own barber. Stripe payments, SMS and email notifications, two-factor login and row-level security, checked with automated tests and security scans | Next.js, React, TypeScript, Node.js, PostgreSQL (Supabase), Drizzle ORM, Redis, Stripe, Twilio, Tailwind CSS |
+| **[Tirana Ride](https://tiranaride.vercel.app)** | Taxi booking for trips inside and outside Tirana: customer, driver and admin apps on one REST API, with the price shown before booking. Empty return trips are offered to every user at a lower price | React, Node.js, Express, MySQL (TiDB), Sequelize, Mapbox, Firebase, Docker |
+| **[Guest Check-in Platform](https://vilamurati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-checkin-template) | Web app sold to four rental hosts and used by 100+ guests so far. Shares the door code only after host approval and deletes guest data after 30 days | React, Node.js, REST API, MySQL (TiDB), PWA |
+| **[Freight Forward](https://klienti-merimonga.vercel.app)** · [code](https://github.com/v1ct0R7/freight-forward-merimonga) | Logistics and dispatch system built by a team of three: customers request and track shipments, dispatchers plan the loads and drivers confirm each delivery | React, Node.js, Express, MySQL (TiDB), Sequelize, Tailwind CSS, JWT |
+| **[Guest House Booking](https://vila-murati.vercel.app)** · [code](https://github.com/v1ct0R7/Guest-House-Template) | Booking website for private guest houses: guests book a stay, order drinks and get travel tips for Albania, and the owner manages it all in an admin panel | React, TypeScript, Node.js, Express, MySQL, Sequelize, Docker |
+| **[Lulea](https://lulea-nine.vercel.app)** | Online flower and gift shop where customers design their own bouquet or gift box piece by piece and see the price update instantly | React, Node.js, Express, REST API |
+| **[Freelance Services Website](https://elvismurati-creator.vercel.app)** | Presents my services, with a contact form | Next.js, React, TypeScript, Tailwind CSS |
 
 ### Research
 
